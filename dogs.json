@@ -22,40 +22,20 @@
       "petstablished_id": "2847174"
     },
     {
-      "name": "Suits",
-      "name_split": 3,
-      "aka": "",
-      "photo": "https://s3.us-east-1.amazonaws.com/petstablished-app-beta/uploads/image/image/6337290/IMG_0146.jpeg",
-      "badge": "Foster needed by 12/1",
+      "name": "Mags",
+      "photo": "https://s3.us-east-1.amazonaws.com/petstablished-app-beta/uploads/image/image/6287283/IMG_0293.jpeg",
+      "badge": "Foster needed by Dec 7",
       "urgent": true,
       "tags": [
-        "6 months",
-        "30 lbs",
-        "Male",
-        "Sleeps through the night",
-        "Velcro dog",
-        "Learning basic commands"
-      ],
-      "bio": "Suits is an adorable, energetic, affectionate puppy who loves cuddles, kisses, playtime, and being close to his people. He’s a happy, curious little Velcro dog who sleeps through the night, is learning basic commands, and needs a patient foster to help guide him through puppyhood and teething!",
-      "petstablished_id": "2847169"
-    },
-    {
-      "name": "Prim",
-      "name_split": 2,
-      "aka": "",
-      "photo": "photos/prim.jpg",
-      "badge": "Temp foster 12/4–12/6",
-      "urgent": true,
-      "tags": [
-        "Temporary foster: 12/4–12/6",
         "4 months",
-        "20 lbs",
+        "15 lbs",
         "Female",
-        "House trained",
-        "Good with kids & dogs"
+        "Pee pad trained",
+        "Knows a few commands",
+        "Loves other dogs"
       ],
-      "bio": "Prim is a smart, gentle puppy who learns fast and loves couch cuddles, blankets and playtime. She needs a temporary foster from 12/4 to 12/6.",
-      "petstablished_id": "2882258"
+      "bio": "Mags is a goofy, affectionate love bug who adores snuggles, walks, meeting new people, and playing with other dogs. She is pee pad trained, knows a few commands, is generally quiet, and loves other dogs.",
+      "petstablished_id": "2882260"
     }
   ],
   "site_url": "https://waldosrescuepen.github.io/waldos-fosters/",
