@@ -4,38 +4,22 @@
   "instagram": "waldosrescue",
   "dogs": [
     {
-      "name": "Fargo",
-      "name_split": 3,
+      "name": "Severance",
+      "name_split": 4,
       "aka": "",
-      "photo": "photos/fargo.jpg",
+      "photo": "photos/severance.jpg",
       "badge": "Foster needed ASAP",
       "urgent": true,
       "tags": [
-        "1 yr 8 mos",
-        "40 lbs",
-        "Female",
-        "Crate trained",
-        "Loves people & dogs",
-        "No cats or kids"
+        "6 months",
+        "20 lbs",
+        "Male",
+        "Dog friendly",
+        "Cat friendly",
+        "Still learning potty training"
       ],
-      "bio": "Fargo is an energetic, smart, affectionate girl who loves people, dog friends, toys and learning tricks for treats. She's crate trained, still working on housebreaking and settling, and would do best with structure in a home without cats, children, or anxious or older dogs.",
-      "petstablished_id": "2847174"
-    },
-    {
-      "name": "Mags",
-      "photo": "https://s3.us-east-1.amazonaws.com/petstablished-app-beta/uploads/image/image/6287283/IMG_0293.jpeg",
-      "badge": "Foster needed by Dec 7",
-      "urgent": true,
-      "tags": [
-        "4 months",
-        "15 lbs",
-        "Female",
-        "Pee pad trained",
-        "Knows a few commands",
-        "Loves other dogs"
-      ],
-      "bio": "Mags is a goofy, affectionate love bug who adores snuggles, walks, meeting new people, and playing with other dogs. She is pee pad trained, knows a few commands, is generally quiet, and loves other dogs.",
-      "petstablished_id": "2882260"
+      "bio": "Severance is an adorable, well-behaved pup who loves playing with other dogs and is amazing with cats. He just needs a little patience, consistency and lots of love as he keeps perfecting his potty training.",
+      "petstablished_id": "2847158"
     }
   ],
   "site_url": "https://waldosrescuepen.github.io/waldos-fosters/",
