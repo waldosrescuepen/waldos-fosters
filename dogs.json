@@ -20,6 +20,38 @@
       ],
       "bio": "Severance is an adorable, well-behaved pup who loves playing with other dogs and is amazing with cats. He just needs a little patience, consistency and lots of love as he keeps perfecting his potty training.",
       "petstablished_id": "2847158"
+    },
+    {
+      "name": "Cheddar in a Sweater",
+      "name_split": 7,
+      "aka": "",
+      "photo": "photos/cheddar.jpg",
+      "badge": "Foster needed",
+      "urgent": false,
+      "tags": [
+        "Goldendoodle",
+        "6-7 years",
+        "55 lbs",
+        "Female"
+      ],
+      "bio": "Cheddar is a sweet, fluffy Goldendoodle who just arrived on our Dec 5 transport. She's ready for a cozy foster home to settle into.",
+      "petstablished_id": "2915461"
+    },
+    {
+      "name": "Elf on the Shelf",
+      "name_split": 3,
+      "aka": "",
+      "photo": "photos/elf.jpg",
+      "badge": "Foster needed",
+      "urgent": false,
+      "tags": [
+        "Mixed breed",
+        "1-2 years",
+        "29 lbs",
+        "Female"
+      ],
+      "bio": "Elf is a sweet black-and-white girl with big ears who just arrived on our Dec 5 transport. She's ready for a cozy foster home to settle into.",
+      "petstablished_id": "2915454"
     }
   ],
   "site_url": "https://waldosrescuepen.github.io/waldos-fosters/",
