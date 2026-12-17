@@ -1,6 +1,6 @@
 {
  "title": "Fosters Needed",
- "intro": "Holiday coverage needed! These sweet pups need foster homes over the holidays, and some can't wait. Tap a dog's button to email us and raise your hand.",
+ "intro": "Urgent foster needed! Rosie needs a cozy home for the holidays, 12/16–12/29. Tap her button to email us and raise your hand.",
  "instagram": "waldosrescue",
  "dogs": [
   {
@@ -19,75 +19,6 @@
    ],
    "bio": "Rosie is the ultimate couch potato! This sweet, easygoing girl loves snuggling, lounging with her people, and exploring outside. She is pee pad trained, great with kids and other dogs, and would make the perfect cozy companion.",
    "petstablished_id": "2915448"
-  },
-  {
-   "name": "Cheddar in a Sweater",
-   "name_split": 7,
-   "aka": "",
-   "photo": "photos/cheddar.jpg",
-   "badge": "Temp foster needed 12/15–1/2",
-   "urgent": true,
-   "tags": [
-    "Goldendoodle",
-    "7 years",
-    "55 lbs",
-    "Female",
-    "Fully potty trained",
-    "Good with dogs & people"
-   ],
-   "bio": "Cheddar is an incredibly sweet, laid-back Goldendoodle who is fully potty trained, great with other dogs and people, and walks beautifully on leash. She’s quiet, can be left home alone uncrated, and loves nothing more than cuddling on the couch!",
-   "petstablished_id": "2915461"
-  },
-  {
-   "name": "Elf on the Shelf",
-   "name_split": 3,
-   "aka": "",
-   "photo": "photos/elf.jpg",
-   "badge": "Foster needed by 12/17",
-   "urgent": true,
-   "tags": [
-    "1.5 years",
-    "30 lbs",
-    "Female",
-    "Loves other dogs",
-    "Sleeps through the night"
-   ],
-   "bio": "Elf is a gentle, affectionate girl who loves snuggling, collecting toys and playing with other dogs. She’s quiet indoors, sleeps through the night and does well when left alone. She’s still working on potty training and building her confidence.",
-   "petstablished_id": "2915454"
-  },
-  {
-   "name": "Mags",
-   "name_split": 2,
-   "aka": "",
-   "photo": "photos/mags.jpg",
-   "badge": "Foster needed by 12/19",
-   "urgent": true,
-   "tags": [
-    "4 months",
-    "15 lbs",
-    "Female",
-    "Uses pee pads",
-    "Cuddly puppy"
-   ],
-   "bio": "Mags is an incredibly affectionate puppy who loves cuddling, napping and playing with toys. She’s nearly potty trained and uses pee pads independently. She would benefit from a foster who can spend time with her and continue working on her independence, crate training and leash manners.",
-   "petstablished_id": "2882260"
-  },
-  {
-   "name": "Daisy & Lou",
-   "name_split": 6,
-   "aka": "",
-   "photo": "photos/daisy-lou.jpg",
-   "badge": "Fosters needed by 12/20",
-   "urgent": true,
-   "tags": [
-    "Sisters",
-    "7 weeks",
-    "3–4 lbs",
-    "Females",
-    "Indoor only"
-   ],
-   "bio": "Daisy Being Lazy and Lou in a Shoe are tiny sisters who are playful, curious and incredibly cuddly! They love exploring, playing and falling asleep in your lap. They’re doing well settling in their crates and are still indoor-only due to their age.",
-   "petstablished_id": "2915492, 2915493"
   }
  ],
  "site_url": "https://waldosrescuepen.github.io/waldos-fosters/",
