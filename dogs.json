@@ -4,6 +4,23 @@
  "instagram": "waldosrescue",
  "dogs": [
   {
+   "name": "Rosie Getting Cozy",
+   "name_split": 5,
+   "aka": "",
+   "photo": "photos/rosie.jpg",
+   "badge": "URGENT foster needed 12/16–12/29",
+   "urgent": true,
+   "tags": [
+    "1.5 years",
+    "40 lbs",
+    "Female",
+    "Pee pad trained",
+    "Good with kids & dogs"
+   ],
+   "bio": "Rosie is the ultimate couch potato! This sweet, easygoing girl loves snuggling, lounging with her people, and exploring outside. She is pee pad trained, great with kids and other dogs, and would make the perfect cozy companion.",
+   "petstablished_id": "2915448"
+  },
+  {
    "name": "Cheddar in a Sweater",
    "name_split": 7,
    "aka": "",
@@ -20,23 +37,6 @@
    ],
    "bio": "Cheddar is an incredibly sweet, laid-back Goldendoodle who is fully potty trained, great with other dogs and people, and walks beautifully on leash. She’s quiet, can be left home alone uncrated, and loves nothing more than cuddling on the couch!",
    "petstablished_id": "2915461"
-  },
-  {
-   "name": "Rosie Getting Cozy",
-   "name_split": 5,
-   "aka": "",
-   "photo": "photos/rosie.jpg",
-   "badge": "Foster needed by 12/16",
-   "urgent": true,
-   "tags": [
-    "1.5 years",
-    "40 lbs",
-    "Female",
-    "Pee pad trained",
-    "Good with kids & dogs"
-   ],
-   "bio": "Rosie is the ultimate couch potato! This sweet, easygoing girl loves snuggling, lounging with her people, and exploring outside. She is pee pad trained, great with kids and other dogs, and would make the perfect cozy companion.",
-   "petstablished_id": "2915448"
   },
   {
    "name": "Elf on the Shelf",
