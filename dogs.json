@@ -1,24 +1,41 @@
 {
  "title": "Fosters Needed",
- "intro": "Urgent foster needed! Rosie needs a cozy home for the holidays, 12/16–12/29. Tap her button to email us and raise your hand.",
+ "intro": "Puppy fosters needed! These tiny pups need cozy foster homes right away. Tap a dog's button to email us and raise your hand.",
  "instagram": "waldosrescue",
  "dogs": [
   {
-   "name": "Rosie Getting Cozy",
-   "name_split": 5,
+   "name": "Brie & Feta",
+   "name_split": 4,
    "aka": "",
-   "photo": "photos/rosie.jpg",
-   "badge": "URGENT foster needed 12/16–12/29",
+   "photo": "photos/brie-feta.jpg",
+   "badge": "Foster needed ASAP",
    "urgent": true,
    "tags": [
-    "1.5 years",
-    "40 lbs",
-    "Female",
-    "Pee pad trained",
-    "Good with kids & dogs"
+    "Must be fostered together",
+    "8 weeks",
+    "Under 3 lbs each",
+    "Females",
+    "Learning pee pads"
    ],
-   "bio": "Rosie is the ultimate couch potato! This sweet, easygoing girl loves snuggling, lounging with her people, and exploring outside. She is pee pad trained, great with kids and other dogs, and would make the perfect cozy companion.",
-   "petstablished_id": "2915448"
+   "bio": "Brie on a Tree and Feta in a Jetta are curious, cuddly puppies who need a foster home together. They love a short play session followed by a nap in your lap, already know sit, and use their pee pads about 75% of the time.",
+   "petstablished_id": "2915488, 2915489"
+  },
+  {
+   "name": "Daisy & Lou",
+   "name_split": 6,
+   "aka": "",
+   "photo": "photos/daisy-lou.jpg",
+   "badge": "Fosters needed by Sunday 12/20",
+   "urgent": true,
+   "tags": [
+    "Sisters",
+    "7 weeks",
+    "3–4 lbs",
+    "Females",
+    "Indoor only"
+   ],
+   "bio": "Daisy Being Lazy and Lou in a Shoe are tiny sisters who are playful, curious and incredibly cuddly! They love exploring, playing and falling asleep in your lap. They’re doing well settling in their crates and are still indoor-only due to their age.",
+   "petstablished_id": "2915492, 2915493"
   }
  ],
  "site_url": "https://waldosrescuepen.github.io/waldos-fosters/",
