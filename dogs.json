@@ -1,41 +1,43 @@
 {
  "title": "Fosters Needed",
- "intro": "Puppy fosters needed! These tiny pups need cozy foster homes right away. Tap a dog's button to email us and raise your hand.",
+ "intro": "Who wants a furry friend over Christmas? These two sweet girls need temporary fosters over the holidays. All food and supplies are provided! Tap a dog's button to email us and raise your hand.",
  "instagram": "waldosrescue",
  "dogs": [
   {
-   "name": "Brie & Feta",
-   "name_split": 4,
-   "aka": "",
-   "photo": "photos/brie-feta.jpg",
-   "badge": "Foster needed ASAP",
+   "name": "Susie",
+   "name_split": 3,
+   "aka": "Atmosphere",
+   "photo": "photos/susie.jpg",
+   "badge": "Temp foster needed 12/24–12/26",
    "urgent": true,
    "tags": [
-    "Must be fostered together",
-    "8 weeks",
-    "Under 3 lbs each",
-    "Females",
-    "Learning pee pads"
+    "Greenpoint",
+    "3.5 years",
+    "75 lbs",
+    "Female",
+    "Fully potty trained",
+    "Can be dog reactive"
    ],
-   "bio": "Brie on a Tree and Feta in a Jetta are curious, cuddly puppies who need a foster home together. They love a short play session followed by a nap in your lap, already know sit, and use their pee pads about 75% of the time.",
-   "petstablished_id": "2915488, 2915489"
+   "bio": "Susie is a sweet snuggle bug who would love to spend Christmas curled up with you! She’s fully potty trained, sleeps through the night and can comfortably be left alone. She can be dog reactive but gets along well with her current foster’s resident dog.",
+   "petstablished_id": "2367291"
   },
   {
-   "name": "Daisy & Lou",
-   "name_split": 6,
+   "name": "Holly on a Trolley",
+   "name_split": 5,
    "aka": "",
-   "photo": "photos/daisy-lou.jpg",
-   "badge": "Fosters needed by Sunday 12/20",
+   "photo": "photos/holly.jpg",
+   "badge": "Temp foster needed 12/26–12/31",
    "urgent": true,
    "tags": [
-    "Sisters",
-    "7 weeks",
-    "3–4 lbs",
-    "Females",
-    "Indoor only"
+    "Upper West Side",
+    "1 year",
+    "28 lbs",
+    "Female",
+    "Loves other dogs",
+    "No cats"
    ],
-   "bio": "Daisy Being Lazy and Lou in a Shoe are tiny sisters who are playful, curious and incredibly cuddly! They love exploring, playing and falling asleep in your lap. They’re doing well settling in their crates and are still indoor-only due to their age.",
-   "petstablished_id": "2915492, 2915493"
+   "bio": "Holly is a sweet, cuddly and playful girl who loves squeaky toys and other dogs. She is nearly potty trained, sleeps in her crate overnight and loves lounging with her humans. Not currently cat friendly.",
+   "petstablished_id": "2915458"
   }
  ],
  "site_url": "https://waldosrescuepen.github.io/waldos-fosters/",
