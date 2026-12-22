@@ -1,43 +1,61 @@
 {
  "title": "Fosters Needed",
- "intro": "Who wants a furry friend over Christmas? These two sweet girls need temporary fosters over the holidays. All food and supplies are provided! Tap a dog's button to email us and raise your hand.",
+ "intro": "These pups need new foster homes in the next week. All food and supplies are provided! Tap a dog's button to email us and raise your hand.",
  "instagram": "waldosrescue",
  "dogs": [
   {
-   "name": "Susie",
-   "name_split": 3,
-   "aka": "Atmosphere",
-   "photo": "photos/susie.jpg",
-   "badge": "Temp foster needed 12/24–12/26",
+   "name": "Daisy & Lou",
+   "name_split": 6,
+   "aka": "",
+   "photo": "photos/daisy-lou.jpg",
+   "badge": "Fosters needed by 12/26",
    "urgent": true,
    "tags": [
-    "Greenpoint",
-    "3.5 years",
-    "75 lbs",
-    "Female",
-    "Fully potty trained",
-    "Can be dog reactive"
+    "Sisters",
+    "8 weeks",
+    "3 lbs",
+    "Females",
+    "Good with dogs & cats",
+    "Indoor only"
    ],
-   "bio": "Susie is a sweet snuggle bug who would love to spend Christmas curled up with you! She’s fully potty trained, sleeps through the night and can comfortably be left alone. She can be dog reactive but gets along well with her current foster’s resident dog.",
-   "petstablished_id": "2367291"
+   "bio": "Daisy Being Lazy and Lou in a Shoe are tiny sisters who are playful, curious and incredibly cuddly! They love exploring, playing and falling asleep in your lap, and are still indoor-only due to their age.",
+   "petstablished_id": "2915492, 2915493"
   },
   {
-   "name": "Holly on a Trolley",
-   "name_split": 5,
+   "name": "Nellie at the Deli",
+   "name_split": 6,
    "aka": "",
-   "photo": "photos/holly.jpg",
-   "badge": "Temp foster needed 12/26–12/31",
+   "photo": "photos/nellie.jpg",
+   "badge": "Foster needed by 12/26",
    "urgent": true,
    "tags": [
-    "Upper West Side",
-    "1 year",
-    "28 lbs",
+    "Beagle",
+    "6 years",
+    "25 lbs",
     "Female",
-    "Loves other dogs",
-    "No cats"
+    "Good with dogs",
+    "Quiet & low shedding"
    ],
-   "bio": "Holly is a sweet, cuddly and playful girl who loves squeaky toys and other dogs. She is nearly potty trained, sleeps in her crate overnight and loves lounging with her humans. Not currently cat friendly.",
-   "petstablished_id": "2915458"
+   "bio": "Nellie is a gentle, sweet girl who’s shy at first and loves snuggling with cozy blankets and other dogs. She’s very quiet, barely sheds and would do best in a calm home.",
+   "petstablished_id": "2915455"
+  },
+  {
+   "name": "Suits",
+   "name_split": 3,
+   "aka": "",
+   "photo": "photos/suits.jpg",
+   "badge": "Foster transfer needed by 12/28",
+   "urgent": true,
+   "tags": [
+    "7 months",
+    "30 lbs",
+    "Male",
+    "Good with dogs & kids",
+    "Food motivated",
+    "Pee-pad trained"
+   ],
+   "bio": "Suits is a goofy, affectionate puppy who loves cuddles, kisses, tug-of-war and peanut butter Kongs. He knows “sit,” is good with dogs and kids, and needs a patient foster to keep up his crate and potty training.",
+   "petstablished_id": "2847169"
   }
  ],
  "site_url": "https://waldosrescuepen.github.io/waldos-fosters/",
