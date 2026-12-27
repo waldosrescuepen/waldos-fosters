@@ -4,24 +4,6 @@
   "instagram": "waldosrescue",
   "dogs": [
     {
-      "name": "Nellie at the Deli",
-      "name_split": 6,
-      "aka": "",
-      "photo": "photos/nellie.jpg",
-      "badge": "Foster needed by 12/26",
-      "urgent": true,
-      "tags": [
-        "Beagle",
-        "6 years",
-        "25 lbs",
-        "Female",
-        "Good with dogs",
-        "Quiet & low shedding"
-      ],
-      "bio": "Nellie is a gentle, sweet girl who’s shy at first and loves snuggling with cozy blankets and other dogs. She’s very quiet, barely sheds and would do best in a calm home.",
-      "petstablished_id": "2915455"
-    },
-    {
       "name": "Suits",
       "name_split": 3,
       "aka": "",
@@ -38,6 +20,24 @@
       ],
       "bio": "Suits is a goofy, affectionate puppy who loves cuddles, kisses, tug-of-war and peanut butter Kongs. He knows “sit,” is good with dogs and kids, and needs a patient foster to keep up his crate and potty training.",
       "petstablished_id": "2847169"
+    },
+    {
+      "name": "Fudge with a Grudge",
+      "name_split": 5,
+      "aka": "",
+      "photo": "photos/fudge.jpg",
+      "badge": "Foster needed by 1/2",
+      "urgent": true,
+      "tags": [
+        "Shih Tzu",
+        "7 years",
+        "15 lbs",
+        "Male",
+        "Good with dogs & kids",
+        "Needs company"
+      ],
+      "bio": "Fudge is a friendly little guy who loves saying hi to everyone, especially kids and other dogs. He’s potty trained but still marks a bit (he wears a wrap indoors), and he barks if left alone too long, so he’d do best with another dog or someone who’s home a lot.",
+      "petstablished_id": "2915463"
     }
   ],
   "site_url": "https://waldosrescuepen.github.io/waldos-fosters/",
