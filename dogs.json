@@ -1,25 +1,24 @@
 {
   "title": "Fosters Needed",
-  "intro": "These pups need new foster homes in the next week. All food and supplies are provided! Tap a dog's button to email us and raise your hand.",
+  "intro": "These sweet boys need foster homes to start the new year. All food and supplies are provided! Tap a dog's button to email us and raise your hand.",
   "instagram": "waldosrescue",
   "dogs": [
     {
-      "name": "Suits",
-      "name_split": 3,
+      "name": "Clove on a Stove",
+      "name_split": 5,
       "aka": "",
-      "photo": "photos/suits.jpg",
-      "badge": "Foster transfer needed by 12/28",
+      "photo": "photos/clove.jpg",
+      "badge": "Foster needed ASAP",
       "urgent": true,
       "tags": [
-        "7 months",
-        "30 lbs",
+        "3 months",
+        "15 lbs",
         "Male",
-        "Good with dogs & kids",
-        "Food motivated",
-        "Pee-pad trained"
+        "Cuddly & playful",
+        "Learning puppy manners"
       ],
-      "bio": "Suits is a goofy, affectionate puppy who loves cuddles, kisses, tug-of-war and peanut butter Kongs. He knows “sit,” is good with dogs and kids, and needs a patient foster to keep up his crate and potty training.",
-      "petstablished_id": "2847169"
+      "bio": "Clove is a loving, cuddly puppy who enjoys attention and playtime. He’s still learning his puppy manners and can get a little overexcited during play.",
+      "petstablished_id": "2915449"
     },
     {
       "name": "Fudge with a Grudge",
@@ -30,14 +29,32 @@
       "urgent": true,
       "tags": [
         "Shih Tzu",
-        "7 years",
+        "7–8 years",
         "15 lbs",
         "Male",
         "Good with dogs & kids",
         "Needs company"
       ],
-      "bio": "Fudge is a friendly little guy who loves saying hi to everyone, especially kids and other dogs. He’s potty trained but still marks a bit (he wears a wrap indoors), and he barks if left alone too long, so he’d do best with another dog or someone who’s home a lot.",
+      "bio": "Fudge is a friendly, affectionate little guy who loves cuddles, walks, breakfast and being with his people. He’s comfortable in his crate and good with kids and other dogs. He still marks a bit (he wears a wrap indoors) and barks if left alone too long, so he’d do best with another dog or someone who’s home a lot.",
       "petstablished_id": "2915463"
+    },
+    {
+      "name": "Haymitch",
+      "name_split": 3,
+      "aka": "Mitchy",
+      "photo": "photos/haymitch.jpg",
+      "badge": "Foster needed by 1/2",
+      "urgent": true,
+      "tags": [
+        "4 months",
+        "35 lbs",
+        "Male",
+        "Crate trained",
+        "Good with dogs & kids",
+        "No cats"
+      ],
+      "bio": "Haymitch is a silly, energetic puppy who loves walks, car rides, puzzle toys, peanut butter treats and cuddles. He’s crate trained, sleeps through the night and knows several commands.",
+      "petstablished_id": "2882261"
     }
   ],
   "site_url": "https://waldosrescuepen.github.io/waldos-fosters/",
