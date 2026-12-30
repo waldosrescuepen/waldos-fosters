@@ -4,6 +4,24 @@
   "instagram": "waldosrescue",
   "dogs": [
     {
+      "name": "Suits",
+      "name_split": 3,
+      "aka": "",
+      "photo": "photos/suits.jpg",
+      "badge": "URGENT: needed by 12/31",
+      "urgent": true,
+      "tags": [
+        "7 months",
+        "30 lbs",
+        "Male",
+        "Good with dogs & kids",
+        "Food motivated",
+        "Pee-pad trained"
+      ],
+      "bio": "Suits goes to boarding tomorrow (12/31) if we can’t find him a foster. He’s a goofy, affectionate puppy who loves cuddles, kisses, tug-of-war and peanut butter Kongs. He knows “sit,” is good with dogs and kids, and needs a patient foster to keep up his crate and potty training.",
+      "petstablished_id": "2847169"
+    },
+    {
       "name": "Clove on a Stove",
       "name_split": 5,
       "aka": "",
